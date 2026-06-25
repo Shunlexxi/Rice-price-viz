@@ -1,14 +1,12 @@
 '''
-A simple streamlit dashboard
+Rice price viz
 '''
 # Loading dependencies
 import pandas as pd
 import streamlit as st
-#import matplotlib.pyplot as plt
 
-# Dataset
-#year = [1994, 1999, 2004, 2008, 2015, 2019, 2024, 2026]
-year = ['1994', '1999', '2004', '2008', '2015', '2019', '2024', '2026']
+# Dataset (Source: Archivi.ng, Market Survey)
+year = [1994, 1999, 2004, 2008, 2015, 2019, 2024, 2026]
 price = [1800, 2500,4500,9000,10000,25000,88000,59000]
 
 df = pd.DataFrame({
